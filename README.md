@@ -1,0 +1,2 @@
+# New.lua
+İdk.lua
